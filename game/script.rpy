@@ -35,7 +35,7 @@ label start:
 """
 
 # Declare characters used by this game.
-define v = Character(_("Valetin"), color="#bd6218")
+define v = Character(_("Valeti"), color="#bd6218")
 define f = Character(_("Fantasma"), color="#7373d9")
 define a = Character(_("Anjo"), color="#ccf001")
 
